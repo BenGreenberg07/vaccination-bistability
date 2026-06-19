@@ -1,7 +1,8 @@
 """
 ================================================================================
 Reversible Vaccination Model -- Full Analysis
-Greenberg & Lee (2026), for Journal of the Royal Society Interface
+Submitted to the Journal of the Royal Society Interface (2026)
+(author details omitted for double-blind review)
 ================================================================================
 Reversible-state model of socially driven vaccination coupled to SIS disease on
 an independent network. Produces all manuscript figures.
