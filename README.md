@@ -1,8 +1,7 @@
 # Tipping points in vaccination systems
 
 Simulation code and figures for *"Tipping points in vaccination systems: bistability,
-irreversibility and early-warning signals"* (submitted to *Journal of the Royal Society
-Interface*).
+irreversibility and early-warning signals"*.
 
 A reversible-state agent-based model of socially driven vaccination: individuals update
 their vaccination status by a stochastic best response to a local social field on an
